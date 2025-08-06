@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+      padding: 0px;
+      margin: 0px;
+      flex-wrap: wrap;
+    }
+    .formbox{
+      height: 100vh;
+      background-image: url(https://cdn.wallpapersafari.com/31/92/a1oLCz.jpg);
+      background-repeat: no-repeat;
+      background-size: 100%;
+    }
+    .content{
+        background: transparent;
+        backdrop-filter: blur(20px);
+        border: 2px solid rgb(91, 91, 91);
+        position: relative;
+        top: 100px;
+        left: 400px;
+        right: 400px;
+        margin-right: 800px;
+        padding-left: 80px;
+        padding-bottom: 100px;
+        padding-top: 100px;
+        border-radius: 20px;
+    }
+    h1{
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      margin-bottom: 100px;
+    }
+    label{
+        display: block;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding-bottom: 10px;
+    }
+    input{
+        margin-bottom: 50px;
+        padding: 15px 300px 15px 15px;
+        border-radius: 4px;
+        background: transparent;
+        font-size: 15px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    input:active{
+        scale: 1.1;
+    }
+    .btn1{
+        display: block;
+        margin-top: 10px;
+        padding: 20px 30px;
+        border-radius: 7px;
+        border: 2px solid rgb(55, 55, 55);
+        background-color: rgb(180, 12, 12);
+        color: rgb(255, 255, 255);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .btn1:hover{
+        scale: 1.1;
+        color: rgb(0, 0, 0);
+        background-color: rgb(2, 255, 36);
+    }
+    .btn{
+        background-color: azure;
+        position: absolute;
+        top: 50px;
+        left: 50px;
+        padding: 28px 20px;
+        border-radius: 100%;
+        background: transparent;
+        backdrop-filter: blur(20px);
+        border: 2px solid rgb(109, 109, 109);
+    }
+    .frgt{
+      position: absolute;
+      top: 450px;
+      left: 400px;
+    }
+    </style>
+</head>
+<body>
+<main>
+<section>
+ <div class="formbox">
+    <button class="btn"><a href="./index12.html" style="text-decoration: none;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;color: aliceblue;">BACK</a></button>
+  <div class="content">
+    <h1>LOGIN JUST BRO!😉</h1>
+    <label for="">Username or E-mail</label>
+    <input type="text" placeholder="Enter ur E-mail/username">
+    <label for="">Password</label>
+    <input type="text" placeholder="Password" id="pwd">
+    <input type="checkbox" onclick="pwd.type= this. checked ? 'text':'password' ">
+    <br>
+    <a href="./index10.html" class="frgt" style="text-decoration: none;color: black;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">forgetten password?</a>
+    <button class="btn1" onclick="alert('YOUR LOGIN REQUEST HAS BEEN SUBMITTED')">LOG IN</button>
+  </div>
+ </div>
+</section>
+</main>
+</body>
+</html>
